@@ -1,0 +1,14 @@
+package com.alejandra.curso.springboot.webapp.springboot_web.models.dto;
+
+public class ParamDto {
+
+    public String message;
+
+    public String getMessage() {
+        return message;
+    }
+
+    public void setMessage(String message) {
+        this.message = message;
+    }
+}
